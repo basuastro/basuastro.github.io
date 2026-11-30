@@ -5,7 +5,7 @@
   if (!root || !window.d3) return;
 
   // Validated for the dark surface (scripts: dataviz validate_palette, mode dark)
-  const C = { amber: "#c9822a", blue: "#4a86e0", rose: "#e0604f" };
+  const C = { amber: "#3fa9d9", blue: "#4a86e0", rose: "#e0604f" };
   const fmt = d3.format(",");
   const fmtNum = (v) => (v == null || Number.isNaN(v) ? "–" : Number.isInteger(v) ? fmt(v) : d3.format(",.1f")(v));
 

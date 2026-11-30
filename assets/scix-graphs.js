@@ -8,7 +8,7 @@
   const LIB_Q = "docs(library/Lyo_uP6QR2OPkW6iGUMGhA)";
   const scixSearch = (q) =>
     `https://scixplorer.org/search?p=1&q=${encodeURIComponent(q)}&sort=date+desc&d=astrophysics`;
-  const COLORS = ["#ffb259", "#ff7a6b", "#79acff", "#b48cff", "#5fd3b3", "#ffd86b", "#ff8fc7", "#8fe3ff", "#c9e27a", "#ffa07a"];
+  const COLORS = ["#5cc8ff", "#ff7a6b", "#79acff", "#b48cff", "#5fd3b3", "#ffd86b", "#ff8fc7", "#8fe3ff", "#c9e27a", "#ffa07a"];
   const color = (d) => (d.hub ? "#ffffff" : COLORS[Math.abs(+d.group || 0) % COLORS.length]);
 
   const tip = document.createElement("div");
