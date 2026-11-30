@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T10:18:37Z",
+ "updated": "2026-11-30T10:05:38Z",
  "library": "Lyo_uP6QR2OPkW6iGUMGhA",
  "authors": {
   "nodes": [
@@ -18,67 +18,67 @@
    {
     "id": 2,
     "name": "Bhagwat, A",
-    "size": 11.292470651445395,
+    "size": 11.15883517021887,
     "group": 1
    },
    {
     "id": 3,
     "name": "Bianco, M",
-    "size": 6.269069711215877,
+    "size": 6.242118017523133,
     "group": 1
    },
    {
     "id": 4,
     "name": "Bolton, J",
-    "size": 8.775482390867236,
+    "size": 8.695301102131323,
     "group": 1
    },
    {
     "id": 5,
     "name": "Boschi, T",
-    "size": 5.898924378777913,
+    "size": 5.879833595745552,
     "group": 1
    },
    {
     "id": 6,
     "name": "Choudhuri, S",
-    "size": 9.145627723305202,
+    "size": 9.057585523908903,
     "group": 1
    },
    {
     "id": 7,
     "name": "Ciardi, B",
-    "size": 55.29041250057141,
+    "size": 54.2223767721806,
     "group": 1
    },
    {
     "id": 8,
     "name": "Costa, T",
-    "size": 11.292470651445395,
+    "size": 11.15883517021887,
     "group": 1
    },
    {
     "id": 9,
     "name": "Datta, K",
-    "size": 8.775482390867236,
+    "size": 8.695301102131323,
     "group": 1
    },
    {
     "id": 10,
     "name": "Garaldi, E",
-    "size": 49.646292784329546,
+    "size": 48.69812327322604,
     "group": 1
    },
    {
     "id": 11,
     "name": "Giri, S",
-    "size": 6.269069711215877,
+    "size": 6.242118017523133,
     "group": 1
    },
    {
     "id": 12,
     "name": "Mellema, G",
-    "size": 6.269069711215877,
+    "size": 6.242118017523133,
     "group": 1
    },
    {
@@ -90,7 +90,7 @@
    {
     "id": 14,
     "name": "Roy, N",
-    "size": 15.06795304231263,
+    "size": 14.854136272350193,
     "group": 1
    },
    {
@@ -102,13 +102,13 @@
    {
     "id": 16,
     "name": "Sarkar, D",
-    "size": 9.145627723305202,
+    "size": 9.057585523908903,
     "group": 1
    },
    {
     "id": 17,
     "name": "Schneider, A",
-    "size": 5.898924378777913,
+    "size": 5.879833595745552,
     "group": 1
    },
    {
@@ -132,7 +132,7 @@
    {
     "id": 21,
     "name": "Viel, M",
-    "size": 8.775482390867236,
+    "size": 8.695301102131323,
     "group": 1
    }
   ],
@@ -507,7 +507,7 @@
     "title": "JWST's GLIMPSE: an overview of the deepest probe of early galaxy formation and cosmic reionization",
     "first_author": "Atek, Hakim",
     "year": "",
-    "citations": 51,
+    "citations": 52,
     "group": 2
    },
    {
@@ -516,7 +516,7 @@
     "title": "A GLIMPSE into the UV Continuum Slopes of the Faintest Galaxies in the Epoch of Reionization",
     "first_author": "Jecmen, Michelle C.",
     "year": "",
-    "citations": 24,
+    "citations": 25,
     "group": 2
    },
    {
@@ -525,7 +525,7 @@
     "title": "A GLIMPSE of the 99%: a census of the faintest galaxies during the epoch of reionization and its implications for galaxy formation models",
     "first_author": "Atek, Hakim",
     "year": "",
-    "citations": 21,
+    "citations": 24,
     "group": 2
    },
    {
@@ -561,7 +561,7 @@
     "title": "GLIMPSE-DDT spectroscopic properties of faint-end galaxies at $z\\sim6$: Towards first metal enrichment, dust production, and ionizing photon production",
     "first_author": "Asada, Yoshihisa",
     "year": "",
-    "citations": 18,
+    "citations": 19,
     "group": 2
    },
    {
@@ -579,7 +579,7 @@
     "title": "Influence of the spectral energy distribution of reionization-era sources on the Lyman-α forest",
     "first_author": "Basu, Arghyadeep",
     "year": "",
-    "citations": 4,
+    "citations": 5,
     "group": 3
    },
    {
@@ -625,7 +625,16 @@
     "first_author": "Bianco, Michele",
     "year": "",
     "citations": 0,
-    "group": 2
+    "group": 3
+   },
+   {
+    "id": 14,
+    "bibcode": "2026arXiv261125823B",
+    "title": "Square Kilometre Array Science Data Challenge 3b: EoR inference",
+    "first_author": "Bait, O.",
+    "year": "",
+    "citations": 0,
+    "group": 3
    }
   ],
   "links": [
@@ -664,6 +673,12 @@
     "target": 10,
     "value": 1,
     "shared": 2
+   },
+   {
+    "source": 0,
+    "target": 11,
+    "value": 1,
+    "shared": 3
    },
    {
     "source": 0,
@@ -744,6 +759,12 @@
     "shared": 10
    },
    {
+    "source": 1,
+    "target": 14,
+    "value": 1,
+    "shared": 1
+   },
+   {
     "source": 2,
     "target": 3,
     "value": 1,
@@ -789,7 +810,7 @@
     "source": 2,
     "target": 11,
     "value": 1,
-    "shared": 1
+    "shared": 22
    },
    {
     "source": 2,
@@ -802,6 +823,12 @@
     "target": 13,
     "value": 1,
     "shared": 20
+   },
+   {
+    "source": 2,
+    "target": 14,
+    "value": 1,
+    "shared": 3
    },
    {
     "source": 3,
@@ -835,6 +862,12 @@
    },
    {
     "source": 3,
+    "target": 11,
+    "value": 1,
+    "shared": 6
+   },
+   {
+    "source": 3,
     "target": 12,
     "value": 1,
     "shared": 14
@@ -844,6 +877,12 @@
     "target": 13,
     "value": 1,
     "shared": 21
+   },
+   {
+    "source": 3,
+    "target": 14,
+    "value": 1,
+    "shared": 1
    },
    {
     "source": 4,
@@ -856,6 +895,12 @@
     "target": 9,
     "value": 1,
     "shared": 31
+   },
+   {
+    "source": 4,
+    "target": 11,
+    "value": 1,
+    "shared": 1
    },
    {
     "source": 4,
@@ -883,6 +928,12 @@
    },
    {
     "source": 6,
+    "target": 11,
+    "value": 1,
+    "shared": 6
+   },
+   {
+    "source": 6,
     "target": 12,
     "value": 1,
     "shared": 2
@@ -894,10 +945,22 @@
     "shared": 2
    },
    {
+    "source": 6,
+    "target": 14,
+    "value": 1,
+    "shared": 2
+   },
+   {
     "source": 7,
     "target": 8,
     "value": 1,
     "shared": 3
+   },
+   {
+    "source": 7,
+    "target": 11,
+    "value": 1,
+    "shared": 2
    },
    {
     "source": 7,
@@ -912,6 +975,12 @@
     "shared": 5
    },
    {
+    "source": 7,
+    "target": 14,
+    "value": 1,
+    "shared": 1
+   },
+   {
     "source": 8,
     "target": 9,
     "value": 1,
@@ -920,6 +989,12 @@
    {
     "source": 8,
     "target": 10,
+    "value": 1,
+    "shared": 4
+   },
+   {
+    "source": 8,
+    "target": 11,
     "value": 1,
     "shared": 4
    },
@@ -936,6 +1011,18 @@
     "shared": 16
    },
    {
+    "source": 8,
+    "target": 14,
+    "value": 1,
+    "shared": 4
+   },
+   {
+    "source": 9,
+    "target": 11,
+    "value": 1,
+    "shared": 1
+   },
+   {
     "source": 9,
     "target": 12,
     "value": 1,
@@ -948,14 +1035,38 @@
     "shared": 10
    },
    {
+    "source": 9,
+    "target": 14,
+    "value": 1,
+    "shared": 2
+   },
+   {
     "source": 10,
     "target": 12,
     "value": 1,
     "shared": 3
    },
    {
+    "source": 10,
+    "target": 14,
+    "value": 1,
+    "shared": 1
+   },
+   {
     "source": 11,
     "target": 12,
+    "value": 1,
+    "shared": 7
+   },
+   {
+    "source": 11,
+    "target": 13,
+    "value": 1,
+    "shared": 12
+   },
+   {
+    "source": 11,
+    "target": 14,
     "value": 1,
     "shared": 1
    },
@@ -964,6 +1075,18 @@
     "target": 13,
     "value": 1,
     "shared": 10
+   },
+   {
+    "source": 12,
+    "target": 14,
+    "value": 1,
+    "shared": 1
+   },
+   {
+    "source": 13,
+    "target": 14,
+    "value": 1,
+    "shared": 16
    }
   ]
  },
@@ -972,515 +1095,515 @@
    "word": "observation",
    "count": 15,
    "papers": 20,
-   "weight": 4.819
+   "weight": 4.965
   },
   {
    "word": "present",
    "count": 10,
    "papers": 11,
-   "weight": 4.649
+   "weight": 4.771
   },
   {
    "word": "star",
    "count": 11,
    "papers": 14,
-   "weight": 4.441
+   "weight": 4.565
   },
   {
    "word": "include",
    "count": 9,
    "papers": 10,
-   "weight": 4.411
+   "weight": 4.524
   },
   {
    "word": "study",
    "count": 9,
    "papers": 10,
-   "weight": 4.411
-  },
-  {
-   "word": "active",
-   "count": 8,
-   "papers": 9,
-   "weight": 4.148
-  },
-  {
-   "word": "nucleus",
-   "count": 8,
-   "papers": 9,
-   "weight": 4.148
-  },
-  {
-   "word": "history",
-   "count": 8,
-   "papers": 9,
-   "weight": 4.148
+   "weight": 4.524
   },
   {
    "word": "result",
    "count": 12,
    "papers": 18,
-   "weight": 4.134
+   "weight": 4.257
+  },
+  {
+   "word": "history",
+   "count": 8,
+   "papers": 9,
+   "weight": 4.252
+  },
+  {
+   "word": "active",
+   "count": 8,
+   "papers": 9,
+   "weight": 4.252
+  },
+  {
+   "word": "nucleus",
+   "count": 8,
+   "papers": 9,
+   "weight": 4.252
   },
   {
    "word": "provide",
    "count": 10,
    "papers": 14,
-   "weight": 4.037
+   "weight": 4.15
   },
   {
    "word": "function",
    "count": 12,
    "papers": 19,
-   "weight": 3.989
+   "weight": 4.109
   },
   {
    "word": "simulation",
    "count": 11,
    "papers": 17,
-   "weight": 3.933
+   "weight": 4.048
   },
   {
-   "word": "observe",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.856
+   "word": "datum",
+   "count": 8,
+   "papers": 10,
+   "weight": 4.021
   },
   {
-   "word": "reveal",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.856
-  },
-  {
-   "word": "field",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.856
+   "word": "property",
+   "count": 10,
+   "papers": 15,
+   "weight": 3.979
   },
   {
    "word": "recent",
    "count": 7,
    "papers": 8,
-   "weight": 3.856
+   "weight": 3.95
   },
   {
    "word": "observational",
    "count": 7,
    "papers": 8,
-   "weight": 3.856
+   "weight": 3.95
   },
   {
-   "word": "deep",
-   "count": 9,
-   "papers": 13,
-   "weight": 3.799
+   "word": "reveal",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
+  },
+  {
+   "word": "field",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
+  },
+  {
+   "word": "observe",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
   },
   {
    "word": "low",
    "count": 9,
    "papers": 13,
-   "weight": 3.799
+   "weight": 3.903
+  },
+  {
+   "word": "deep",
+   "count": 9,
+   "papers": 13,
+   "weight": 3.903
   },
   {
    "word": "constraint",
    "count": 9,
    "papers": 13,
-   "weight": 3.799
-  },
-  {
-   "word": "detection",
-   "count": 8,
-   "papers": 11,
-   "weight": 3.719
-  },
-  {
-   "word": "lense",
-   "count": 8,
-   "papers": 11,
-   "weight": 3.719
+   "weight": 3.903
   },
   {
    "word": "galactic",
    "count": 10,
    "papers": 16,
-   "weight": 3.716
+   "weight": 3.823
+  },
+  {
+   "word": "detection",
+   "count": 8,
+   "papers": 11,
+   "weight": 3.817
+  },
+  {
+   "word": "lense",
+   "count": 8,
+   "papers": 11,
+   "weight": 3.817
   },
   {
    "word": "redshift",
    "count": 13,
    "papers": 24,
-   "weight": 3.683
+   "weight": 3.799
   },
   {
    "word": "early",
    "count": 11,
    "papers": 19,
-   "weight": 3.657
-  },
-  {
-   "word": "medium",
-   "count": 9,
-   "papers": 14,
-   "weight": 3.633
-  },
-  {
-   "word": "property",
-   "count": 9,
-   "papers": 14,
-   "weight": 3.633
+   "weight": 3.767
   },
   {
    "word": "evolution",
    "count": 9,
    "papers": 14,
-   "weight": 3.633
+   "weight": 3.735
   },
   {
-   "word": "datum",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.63
+   "word": "medium",
+   "count": 9,
+   "papers": 14,
+   "weight": 3.735
   },
   {
-   "word": "relation",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.63
-  },
-  {
-   "word": "cosmological",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.63
-  },
-  {
-   "word": "depth",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.63
-  },
-  {
-   "word": "explore",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.63
+   "word": "glimpse",
+   "count": 9,
+   "papers": 14,
+   "weight": 3.735
   },
   {
    "word": "high",
    "count": 12,
    "papers": 22,
-   "weight": 3.612
+   "weight": 3.724
+  },
+  {
+   "word": "cosmological",
+   "count": 7,
+   "papers": 9,
+   "weight": 3.72
+  },
+  {
+   "word": "depth",
+   "count": 7,
+   "papers": 9,
+   "weight": 3.72
+  },
+  {
+   "word": "relation",
+   "count": 7,
+   "papers": 9,
+   "weight": 3.72
+  },
+  {
+   "word": "explore",
+   "count": 7,
+   "papers": 9,
+   "weight": 3.72
   },
   {
    "word": "survey",
    "count": 10,
    "papers": 17,
-   "weight": 3.575
+   "weight": 3.68
   },
   {
    "word": "find",
    "count": 8,
    "papers": 12,
-   "weight": 3.539
+   "weight": 3.634
   },
   {
    "word": "emission",
    "count": 9,
    "papers": 15,
-   "weight": 3.483
+   "weight": 3.581
   },
   {
    "word": "NIRSpec",
    "count": 7,
    "papers": 10,
-   "weight": 3.431
+   "weight": 3.519
   },
   {
    "word": "large",
    "count": 7,
    "papers": 10,
-   "weight": 3.431
+   "weight": 3.519
   },
   {
    "word": "formation",
    "count": 12,
    "papers": 24,
-   "weight": 3.4
-  },
-  {
-   "word": "glimpse",
-   "count": 8,
-   "papers": 13,
-   "weight": 3.377
+   "weight": 3.507
   },
   {
    "word": "luminosity",
    "count": 9,
    "papers": 16,
-   "weight": 3.344
-  },
-  {
-   "word": "drive",
-   "count": 6,
-   "papers": 8,
-   "weight": 3.305
-  },
-  {
-   "word": "require",
-   "count": 6,
-   "papers": 8,
-   "weight": 3.305
-  },
-  {
-   "word": "radiative",
-   "count": 6,
-   "papers": 8,
-   "weight": 3.305
+   "weight": 3.441
   },
   {
    "word": "JWST",
    "count": 15,
    "papers": 34,
-   "weight": 3.29
+   "weight": 3.402
+  },
+  {
+   "word": "drive",
+   "count": 6,
+   "papers": 8,
+   "weight": 3.386
+  },
+  {
+   "word": "require",
+   "count": 6,
+   "papers": 8,
+   "weight": 3.386
+  },
+  {
+   "word": "radiative",
+   "count": 6,
+   "papers": 8,
+   "weight": 3.386
   },
   {
    "word": "sample",
    "count": 7,
    "papers": 11,
-   "weight": 3.254
+   "weight": 3.34
   },
   {
    "word": "produce",
    "count": 7,
    "papers": 11,
-   "weight": 3.254
+   "weight": 3.34
   },
   {
    "word": "scale",
    "count": 9,
    "papers": 17,
-   "weight": 3.218
+   "weight": 3.312
   },
   {
    "word": "abundance",
    "count": 6,
    "papers": 9,
-   "weight": 3.111
-  },
-  {
-   "word": "time",
-   "count": 6,
-   "papers": 9,
-   "weight": 3.111
+   "weight": 3.189
   },
   {
    "word": "constrain",
    "count": 6,
    "papers": 9,
-   "weight": 3.111
+   "weight": 3.189
+  },
+  {
+   "word": "time",
+   "count": 6,
+   "papers": 9,
+   "weight": 3.189
   },
   {
    "word": "strong",
    "count": 6,
    "papers": 9,
-   "weight": 3.111
-  },
-  {
-   "word": "population",
-   "count": 7,
-   "papers": 12,
-   "weight": 3.097
+   "weight": 3.189
   },
   {
    "word": "remain",
    "count": 7,
    "papers": 12,
-   "weight": 3.097
+   "weight": 3.18
+  },
+  {
+   "word": "population",
+   "count": 7,
+   "papers": 12,
+   "weight": 3.18
   },
   {
    "word": "end",
    "count": 7,
    "papers": 12,
-   "weight": 3.097
+   "weight": 3.18
   },
   {
    "word": "power",
    "count": 6,
    "papers": 10,
-   "weight": 2.941
+   "weight": 3.016
+  },
+  {
+   "word": "source",
+   "count": 8,
+   "papers": 17,
+   "weight": 2.944
   },
   {
    "word": "mass",
    "count": 12,
    "papers": 31,
-   "weight": 2.823
+   "weight": 2.916
   },
   {
    "word": "stellar",
    "count": 6,
    "papers": 11,
-   "weight": 2.789
+   "weight": 2.863
   },
   {
    "word": "magnitude",
    "count": 5,
    "papers": 8,
-   "weight": 2.755
+   "weight": 2.821
   },
   {
    "word": "probe",
    "count": 5,
    "papers": 8,
-   "weight": 2.755
+   "weight": 2.821
   },
   {
    "word": "GLIMPSE",
    "count": 5,
    "papers": 8,
-   "weight": 2.755
-  },
-  {
-   "word": "source",
-   "count": 7,
-   "papers": 16,
-   "weight": 2.601
-  },
-  {
-   "word": "spectra",
-   "count": 5,
-   "papers": 9,
-   "weight": 2.593
-  },
-  {
-   "word": "measurement",
-   "count": 5,
-   "papers": 9,
-   "weight": 2.593
+   "weight": 2.821
   },
   {
    "word": "program",
    "count": 5,
    "papers": 9,
-   "weight": 2.593
+   "weight": 2.657
+  },
+  {
+   "word": "measurement",
+   "count": 5,
+   "papers": 9,
+   "weight": 2.657
+  },
+  {
+   "word": "spectra",
+   "count": 5,
+   "papers": 9,
+   "weight": 2.657
   },
   {
    "word": "faint",
    "count": 6,
    "papers": 13,
-   "weight": 2.532
+   "weight": 2.602
   },
   {
    "word": "ionize",
    "count": 8,
    "papers": 21,
-   "weight": 2.486
+   "weight": 2.563
   },
   {
    "word": "feedback",
    "count": 5,
    "papers": 10,
-   "weight": 2.45
+   "weight": 2.513
   },
   {
    "word": "line",
    "count": 9,
    "papers": 26,
-   "weight": 2.408
+   "weight": 2.486
   },
   {
    "word": "host",
    "count": 5,
    "papers": 11,
-   "weight": 2.324
+   "weight": 2.386
   },
   {
    "word": "photon",
    "count": 5,
    "papers": 11,
-   "weight": 2.324
+   "weight": 2.386
   },
   {
    "word": "reionization",
    "count": 10,
    "papers": 32,
-   "weight": 2.297
+   "weight": 2.374
   },
   {
    "word": "model",
    "count": 12,
    "papers": 41,
-   "weight": 2.276
+   "weight": 2.356
   },
   {
    "word": "fraction",
    "count": 4,
    "papers": 8,
-   "weight": 2.204
+   "weight": 2.257
   },
   {
    "word": "dark",
    "count": 4,
    "papers": 8,
-   "weight": 2.204
+   "weight": 2.257
   },
   {
    "word": "forest",
    "count": 4,
    "papers": 8,
-   "weight": 2.204
+   "weight": 2.257
   },
   {
    "word": "gas",
    "count": 7,
    "papers": 21,
-   "weight": 2.176
-  },
-  {
-   "word": "production",
-   "count": 4,
-   "papers": 9,
-   "weight": 2.074
+   "weight": 2.242
   },
   {
    "word": "transition",
    "count": 4,
    "papers": 9,
-   "weight": 2.074
+   "weight": 2.126
+  },
+  {
+   "word": "production",
+   "count": 4,
+   "papers": 9,
+   "weight": 2.126
   }
  ],
  "metrics": {
   "all": {
-   "papers": 23,
-   "reads": 3845,
-   "citations": 295,
-   "refereed_citations": 134,
-   "citing_papers": 218,
-   "self_citations": 25,
+   "papers": 24,
+   "reads": 3895,
+   "citations": 305,
+   "refereed_citations": 140,
+   "citing_papers": 225,
+   "self_citations": 26,
    "h": 10,
    "g": 15,
    "i10": 10,
    "i100": 0,
    "m": 1.6666666666666667,
-   "tori": 0.4544396918949253,
-   "riq": 112,
-   "read10": 721.7081209019606
+   "tori": 0.47451896085884726,
+   "riq": 114,
+   "read10": 746.6644227844359
   },
   "refereed": {
    "papers": 12,
-   "reads": 2939,
-   "citations": 212,
-   "refereed_citations": 101,
-   "citing_papers": 176,
-   "self_citations": 16,
+   "reads": 2956,
+   "citations": 220,
+   "refereed_citations": 105,
+   "citing_papers": 183,
+   "self_citations": 17,
    "h": 8,
    "g": 12,
    "i10": 7,
    "i100": 0,
    "m": 1.3333333333333333,
-   "tori": 0.4362798481646057,
-   "riq": 110,
-   "read10": 521.0252630372676
+   "tori": 0.45561919620288327,
+   "riq": 112,
+   "read10": 519.8305896947364
   },
   "papers": {
    "all": {
@@ -1489,7 +1612,7 @@
     "2023": 0,
     "2024": 1,
     "2025": 2,
-    "2026": 18
+    "2026": 19
    },
    "refereed": {
     "2021": 1,
@@ -1532,7 +1655,7 @@
     "2023": 100,
     "2024": 266,
     "2025": 841,
-    "2026": 2454
+    "2026": 2504
    },
    "refereed": {
     "1996": 0,
@@ -1565,7 +1688,7 @@
     "2023": 100,
     "2024": 266,
     "2025": 686,
-    "2026": 1703
+    "2026": 1720
    }
   },
   "citations": {
@@ -1583,7 +1706,7 @@
     "2023": 4,
     "2024": 5,
     "2025": 9,
-    "2026": 79
+    "2026": 83
    },
    "ref_to_nonref": {
     "2013": 0,
@@ -1599,7 +1722,7 @@
     "2023": 0,
     "2024": 0,
     "2025": 0,
-    "2026": 33
+    "2026": 35
    },
    "nonref_to_ref": {
     "2013": 1,
@@ -1615,7 +1738,7 @@
     "2023": 1,
     "2024": 1,
     "2025": 4,
-    "2026": 104
+    "2026": 108
    },
    "nonref_to_nonref": {
     "2013": 0,
@@ -1665,7 +1788,7 @@
     "2023": 0.03366089554,
     "2024": 0.06215796840469378,
     "2025": 0.07809995586514606,
-    "2026": 0.4544396918949253
+    "2026": 0.47451896085884726
    }
   }
  }
