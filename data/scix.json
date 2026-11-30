@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:05:38Z",
+ "updated": "2026-11-30T18:19:40Z",
  "library": "Lyo_uP6QR2OPkW6iGUMGhA",
  "authors": {
   "nodes": [
@@ -1176,18 +1176,6 @@
    "weight": 3.979
   },
   {
-   "word": "recent",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.95
-  },
-  {
-   "word": "observational",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.95
-  },
-  {
    "word": "reveal",
    "count": 7,
    "papers": 8,
@@ -1200,16 +1188,22 @@
    "weight": 3.95
   },
   {
-   "word": "observe",
+   "word": "recent",
    "count": 7,
    "papers": 8,
    "weight": 3.95
   },
   {
-   "word": "low",
-   "count": 9,
-   "papers": 13,
-   "weight": 3.903
+   "word": "observational",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
+  },
+  {
+   "word": "observe",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
   },
   {
    "word": "deep",
@@ -1219,6 +1213,12 @@
   },
   {
    "word": "constraint",
+   "count": 9,
+   "papers": 13,
+   "weight": 3.903
+  },
+  {
+   "word": "low",
    "count": 9,
    "papers": 13,
    "weight": 3.903
@@ -1254,13 +1254,13 @@
    "weight": 3.767
   },
   {
-   "word": "evolution",
+   "word": "medium",
    "count": 9,
    "papers": 14,
    "weight": 3.735
   },
   {
-   "word": "medium",
+   "word": "evolution",
    "count": 9,
    "papers": 14,
    "weight": 3.735
@@ -1278,6 +1278,12 @@
    "weight": 3.724
   },
   {
+   "word": "relation",
+   "count": 7,
+   "papers": 9,
+   "weight": 3.72
+  },
+  {
    "word": "cosmological",
    "count": 7,
    "papers": 9,
@@ -1285,12 +1291,6 @@
   },
   {
    "word": "depth",
-   "count": 7,
-   "papers": 9,
-   "weight": 3.72
-  },
-  {
-   "word": "relation",
    "count": 7,
    "papers": 9,
    "weight": 3.72
@@ -1350,13 +1350,13 @@
    "weight": 3.402
   },
   {
-   "word": "drive",
+   "word": "require",
    "count": 6,
    "papers": 8,
    "weight": 3.386
   },
   {
-   "word": "require",
+   "word": "drive",
    "count": 6,
    "papers": 8,
    "weight": 3.386
@@ -1386,7 +1386,7 @@
    "weight": 3.312
   },
   {
-   "word": "abundance",
+   "word": "time",
    "count": 6,
    "papers": 9,
    "weight": 3.189
@@ -1398,7 +1398,7 @@
    "weight": 3.189
   },
   {
-   "word": "time",
+   "word": "abundance",
    "count": 6,
    "papers": 9,
    "weight": 3.189
@@ -1410,13 +1410,13 @@
    "weight": 3.189
   },
   {
-   "word": "remain",
+   "word": "population",
    "count": 7,
    "papers": 12,
    "weight": 3.18
   },
   {
-   "word": "population",
+   "word": "remain",
    "count": 7,
    "papers": 12,
    "weight": 3.18
@@ -1470,12 +1470,6 @@
    "weight": 2.821
   },
   {
-   "word": "program",
-   "count": 5,
-   "papers": 9,
-   "weight": 2.657
-  },
-  {
    "word": "measurement",
    "count": 5,
    "papers": 9,
@@ -1483,6 +1477,12 @@
   },
   {
    "word": "spectra",
+   "count": 5,
+   "papers": 9,
+   "weight": 2.657
+  },
+  {
+   "word": "program",
    "count": 5,
    "papers": 9,
    "weight": 2.657
