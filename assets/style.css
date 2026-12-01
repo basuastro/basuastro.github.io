@@ -589,3 +589,7 @@ figcaption { font-size: .84rem; color: var(--faint); margin-top: .7rem; line-hei
 
 /* Visitor globe (mapmyvisitors) */
 .visitor-globe { width: 300px; max-width: 100%; margin-inline: auto; }
+/* The widget hides the globe until a scroll event fires while it is fully in
+   view, which often never happens near the page bottom. Always show it. */
+.visitor-globe .mmvst_inner { display: block !important; }
+.visitor-globe .mmvst_globe { transform: none !important; opacity: 1 !important; visibility: visible !important; }
