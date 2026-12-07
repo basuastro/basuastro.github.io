@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:19:40Z",
+ "updated": "2026-12-07T18:25:22Z",
  "library": "Lyo_uP6QR2OPkW6iGUMGhA",
  "authors": {
   "nodes": [
@@ -18,7 +18,7 @@
    {
     "id": 2,
     "name": "Bhagwat, A",
-    "size": 11.15883517021887,
+    "size": 11.158835170218872,
     "group": 1
    },
    {
@@ -42,19 +42,19 @@
    {
     "id": 6,
     "name": "Choudhuri, S",
-    "size": 9.057585523908903,
+    "size": 9.057585523908905,
     "group": 1
    },
    {
     "id": 7,
     "name": "Ciardi, B",
-    "size": 54.2223767721806,
+    "size": 54.22237677218061,
     "group": 1
    },
    {
     "id": 8,
     "name": "Costa, T",
-    "size": 11.15883517021887,
+    "size": 11.158835170218872,
     "group": 1
    },
    {
@@ -66,7 +66,7 @@
    {
     "id": 10,
     "name": "Garaldi, E",
-    "size": 48.69812327322604,
+    "size": 48.698123273226045,
     "group": 1
    },
    {
@@ -90,7 +90,7 @@
    {
     "id": 14,
     "name": "Roy, N",
-    "size": 14.854136272350193,
+    "size": 14.854136272350194,
     "group": 1
    },
    {
@@ -102,7 +102,7 @@
    {
     "id": 16,
     "name": "Sarkar, D",
-    "size": 9.057585523908903,
+    "size": 9.057585523908905,
     "group": 1
    },
    {
@@ -507,7 +507,7 @@
     "title": "JWST's GLIMPSE: an overview of the deepest probe of early galaxy formation and cosmic reionization",
     "first_author": "Atek, Hakim",
     "year": "",
-    "citations": 52,
+    "citations": 53,
     "group": 2
    },
    {
@@ -516,7 +516,7 @@
     "title": "A GLIMPSE into the UV Continuum Slopes of the Faintest Galaxies in the Epoch of Reionization",
     "first_author": "Jecmen, Michelle C.",
     "year": "",
-    "citations": 25,
+    "citations": 26,
     "group": 2
    },
    {
@@ -525,7 +525,7 @@
     "title": "A GLIMPSE of the 99%: a census of the faintest galaxies during the epoch of reionization and its implications for galaxy formation models",
     "first_author": "Atek, Hakim",
     "year": "",
-    "citations": 24,
+    "citations": 25,
     "group": 2
    },
    {
@@ -539,21 +539,21 @@
    },
    {
     "id": 4,
-    "bibcode": "2024MNRAS.532..841B",
-    "title": "Helium reionization from empirical quasar luminosity functions before and after JWST",
-    "first_author": "Basu, Arghyadeep",
-    "year": "",
-    "citations": 12,
-    "group": 3
-   },
-   {
-    "id": 5,
     "bibcode": "2026arXiv260506770H",
     "title": "A Glimpse of the Low-Mass End of the Direct Mass-Metallicity Relation at $z\\sim6-8$",
     "first_author": "Hsiao, Tiger Yu-Yang",
     "year": "",
-    "citations": 14,
+    "citations": 15,
     "group": 2
+   },
+   {
+    "id": 5,
+    "bibcode": "2024MNRAS.532..841B",
+    "title": "Helium reionization from empirical quasar luminosity functions before and after JWST",
+    "first_author": "Basu, Arghyadeep",
+    "year": "",
+    "citations": 11,
+    "group": 3
    },
    {
     "id": 6,
@@ -772,7 +772,7 @@
    },
    {
     "source": 2,
-    "target": 4,
+    "target": 5,
     "value": 1,
     "shared": 2
    },
@@ -832,7 +832,7 @@
    },
    {
     "source": 3,
-    "target": 4,
+    "target": 5,
     "value": 1,
     "shared": 2
    },
@@ -886,30 +886,36 @@
    },
    {
     "source": 4,
+    "target": 6,
+    "value": 1,
+    "shared": 3
+   },
+   {
+    "source": 5,
     "target": 8,
     "value": 1,
     "shared": 26
    },
    {
-    "source": 4,
+    "source": 5,
     "target": 9,
     "value": 1,
     "shared": 31
    },
    {
-    "source": 4,
+    "source": 5,
     "target": 11,
     "value": 1,
     "shared": 1
    },
    {
-    "source": 4,
+    "source": 5,
     "target": 12,
     "value": 1,
     "shared": 2
    },
    {
-    "source": 4,
+    "source": 5,
     "target": 13,
     "value": 1,
     "shared": 7
@@ -1176,6 +1182,12 @@
    "weight": 3.979
   },
   {
+   "word": "observe",
+   "count": 7,
+   "papers": 8,
+   "weight": 3.95
+  },
+  {
    "word": "reveal",
    "count": 7,
    "papers": 8,
@@ -1188,19 +1200,13 @@
    "weight": 3.95
   },
   {
-   "word": "recent",
-   "count": 7,
-   "papers": 8,
-   "weight": 3.95
-  },
-  {
    "word": "observational",
    "count": 7,
    "papers": 8,
    "weight": 3.95
   },
   {
-   "word": "observe",
+   "word": "recent",
    "count": 7,
    "papers": 8,
    "weight": 3.95
@@ -1212,13 +1218,13 @@
    "weight": 3.903
   },
   {
-   "word": "constraint",
+   "word": "low",
    "count": 9,
    "papers": 13,
    "weight": 3.903
   },
   {
-   "word": "low",
+   "word": "constraint",
    "count": 9,
    "papers": 13,
    "weight": 3.903
@@ -1284,13 +1290,13 @@
    "weight": 3.72
   },
   {
-   "word": "cosmological",
+   "word": "depth",
    "count": 7,
    "papers": 9,
    "weight": 3.72
   },
   {
-   "word": "depth",
+   "word": "cosmological",
    "count": 7,
    "papers": 9,
    "weight": 3.72
@@ -1350,13 +1356,13 @@
    "weight": 3.402
   },
   {
-   "word": "require",
+   "word": "drive",
    "count": 6,
    "papers": 8,
    "weight": 3.386
   },
   {
-   "word": "drive",
+   "word": "require",
    "count": 6,
    "papers": 8,
    "weight": 3.386
@@ -1560,13 +1566,13 @@
    "weight": 2.242
   },
   {
-   "word": "transition",
+   "word": "production",
    "count": 4,
    "papers": 9,
    "weight": 2.126
   },
   {
-   "word": "production",
+   "word": "transition",
    "count": 4,
    "papers": 9,
    "weight": 2.126
@@ -1575,35 +1581,35 @@
  "metrics": {
   "all": {
    "papers": 24,
-   "reads": 3895,
-   "citations": 305,
-   "refereed_citations": 140,
-   "citing_papers": 225,
-   "self_citations": 26,
+   "reads": 3938,
+   "citations": 314,
+   "refereed_citations": 144,
+   "citing_papers": 234,
+   "self_citations": 27,
    "h": 10,
-   "g": 15,
+   "g": 16,
    "i10": 10,
    "i100": 0,
    "m": 1.6666666666666667,
-   "tori": 0.47451896085884726,
-   "riq": 114,
-   "read10": 746.6644227844359
+   "tori": 0.23708918995755818,
+   "riq": 81,
+   "read10": 172.7006816944358
   },
   "refereed": {
    "papers": 12,
-   "reads": 2956,
-   "citations": 220,
-   "refereed_citations": 105,
-   "citing_papers": 183,
-   "self_citations": 17,
+   "reads": 2970,
+   "citations": 226,
+   "refereed_citations": 108,
+   "citing_papers": 189,
+   "self_citations": 18,
    "h": 8,
    "g": 12,
    "i10": 7,
    "i100": 0,
    "m": 1.3333333333333333,
-   "tori": 0.45561919620288327,
-   "riq": 112,
-   "read10": 519.8305896947364
+   "tori": 0.21672476039947264,
+   "riq": 77,
+   "read10": 135.48190340125822
   },
   "papers": {
    "all": {
@@ -1655,7 +1661,7 @@
     "2023": 100,
     "2024": 266,
     "2025": 841,
-    "2026": 2504
+    "2026": 2547
    },
    "refereed": {
     "1996": 0,
@@ -1688,7 +1694,7 @@
     "2023": 100,
     "2024": 266,
     "2025": 686,
-    "2026": 1720
+    "2026": 1734
    }
   },
   "citations": {
@@ -1706,7 +1712,7 @@
     "2023": 4,
     "2024": 5,
     "2025": 9,
-    "2026": 83
+    "2026": 86
    },
    "ref_to_nonref": {
     "2013": 0,
@@ -1722,7 +1728,7 @@
     "2023": 0,
     "2024": 0,
     "2025": 0,
-    "2026": 35
+    "2026": 36
    },
    "nonref_to_ref": {
     "2013": 1,
@@ -1738,7 +1744,7 @@
     "2023": 1,
     "2024": 1,
     "2025": 4,
-    "2026": 108
+    "2026": 111
    },
    "nonref_to_nonref": {
     "2013": 0,
@@ -1754,7 +1760,7 @@
     "2023": 0,
     "2024": 0,
     "2025": 4,
-    "2026": 46
+    "2026": 48
    }
   },
   "timeseries": {
@@ -1780,7 +1786,7 @@
     "2023": 2,
     "2024": 3,
     "2025": 4,
-    "2026": 15
+    "2026": 16
    },
    "tori": {
     "2021": 0.00771356174,
@@ -1788,7 +1794,7 @@
     "2023": 0.03366089554,
     "2024": 0.06215796840469378,
     "2025": 0.07809995586514606,
-    "2026": 0.47451896085884726
+    "2026": 0.23708918995755818
    }
   }
  }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:19:51Z",
+  "updated": "2026-12-07T18:25:35Z",
   "papers": {
     "identifier:\"2026MNRAS.552g1709B\"": {
       "bibcode": "2026MNRAS.552g1709B",
@@ -15,7 +15,7 @@
     },
     "identifier:\"2024MNRAS.532..841B\"": {
       "bibcode": "2024MNRAS.532..841B",
-      "citations": 12
+      "citations": 11
     },
     "identifier:\"2022MNRAS.517.5063B\"": {
       "bibcode": "2022MNRAS.517.5063B",
@@ -23,43 +23,43 @@
     },
     "identifier:\"2021MNRAS.502.1605B\"": {
       "bibcode": "2021MNRAS.502.1605B",
-      "citations": 16
+      "citations": 17
     },
     "identifier:\"2026arXiv261107070C\"": {
       "bibcode": "2026arXiv261107070C",
-      "citations": 0
-    },
-    "identifier:\"2026arXiv261125823B\"": {
-      "bibcode": "2026arXiv261125823B",
-      "citations": 0
-    },
-    "identifier:\"2026arXiv261107027C\"": {
-      "bibcode": "2026arXiv261107027C",
-      "citations": 0
-    },
-    "identifier:\"2026arXiv261110102K\"": {
-      "bibcode": "2026arXiv261110102K",
-      "citations": 0
-    },
-    "identifier:\"2026arXiv261107006P\"": {
-      "bibcode": "2026arXiv261107006P",
       "citations": 0
     },
     "identifier:\"2026A&A...715A..57K\"": {
       "bibcode": "2026A&A...715A..57K",
       "citations": 8
     },
-    "identifier:\"2026arXiv261037751M\"": {
-      "bibcode": "2026arXiv261037751M",
+    "identifier:\"2026arXiv261107027C\"": {
+      "bibcode": "2026arXiv261107027C",
+      "citations": 1
+    },
+    "identifier:\"2026arXiv261107006P\"": {
+      "bibcode": "2026arXiv261107006P",
+      "citations": 0
+    },
+    "identifier:\"2026arXiv261110102K\"": {
+      "bibcode": "2026arXiv261110102K",
+      "citations": 0
+    },
+    "identifier:\"2026arXiv261125823B\"": {
+      "bibcode": "2026arXiv261125823B",
       "citations": 0
     },
     "identifier:\"2026arXiv261024064B\"": {
       "bibcode": "2026arXiv261024064B",
       "citations": 0
     },
+    "identifier:\"2026arXiv261037751M\"": {
+      "bibcode": "2026arXiv261037751M",
+      "citations": 0
+    },
     "identifier:\"2026OJAp....966816A\"": {
       "bibcode": "2026OJAp....966816A",
-      "citations": 24
+      "citations": 25
     },
     "identifier:\"2026A&A...710L..15K\"": {
       "bibcode": "2026A&A...710L..15K",
@@ -67,23 +67,23 @@
     },
     "identifier:\"2026ApJ..1003..244F\"": {
       "bibcode": "2026ApJ..1003..244F",
-      "citations": 28
+      "citations": 30
     },
     "identifier:\"2026ApJ..1004..153K\"": {
       "bibcode": "2026ApJ..1004..153K",
-      "citations": 73
+      "citations": 75
+    },
+    "identifier:\"2026arXiv260506770H\"": {
+      "bibcode": "2026arXiv260506770H",
+      "citations": 15
     },
     "identifier:\"2026yCat..37109015K\"": {
       "bibcode": "2026yCat..37109015K",
       "citations": 0
     },
-    "identifier:\"2026arXiv260506770H\"": {
-      "bibcode": "2026arXiv260506770H",
-      "citations": 14
-    },
     "identifier:\"2026ApJ..1001..234J\"": {
       "bibcode": "2026ApJ..1001..234J",
-      "citations": 25
+      "citations": 26
     },
     "identifier:\"2026arXiv260120045A\"": {
       "bibcode": "2026arXiv260120045A",
@@ -91,7 +91,7 @@
     },
     "identifier:\"2025arXiv251107542A\"": {
       "bibcode": "2025arXiv251107542A",
-      "citations": 52
+      "citations": 53
     },
     "identifier:\"arXiv:2510.22043\"": {
       "bibcode": "2025arXiv251022043B",
